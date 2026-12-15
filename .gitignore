@@ -1,0 +1,14 @@
+node_modules/
+dist/
+tests/profile/
+tests/result.txt
+*.log
+*.exe
+*.zip
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+Thumbs.db
+.DS_Store
